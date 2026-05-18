@@ -1,0 +1,12 @@
+;; This file defines the `alt-pressed` layer, which is activated when the Alt key is held down.
+;; It is used as a modifier layer for the Space-cadet thumb keys, and can also  
+;; be used as a combo layer for other keys, like the alt-gr key in this configuration.
+;; You can customize it as you wish, but it is recommended to keep it as-is for better compatibility
+
+(deflayer alt-pressed
+  _    _    _    _    _    _    _    _    _    _    _
+  _    _    _    _    _         _    _    _    _    _
+  _    _    _    _    _         _    _    _    _    _
+  _    _    _    _    _    _    _    _    _    _    _
+            _              _              @to-combo
+)
