@@ -39,9 +39,9 @@
 ;; If you just want angle mod, you still have to enable the standard base.
 
 ;;(include deflayer/base.kbd)  ;; standard keyboard behavior
- (include deflayer/base_lt.kbd)  ;; layer-taps on both thumb keys
+(include deflayer/base_lt.kbd)  ;; layer-taps on both thumb keys
 ;; (include deflayer/base_lt_hrm.kbd)  ;; layer-taps + home-row mods
- (include deflayer/gaming.kbd) ;; gaming-friendly layer-taps on both thumb keys, no layer-tap on Space, no home-row mods
+(include deflayer/gaming.kbd) ;; gaming-friendly layer-taps on both thumb keys, no layer-tap on Space, no home-row mods
 (include deflayer/gaming_arrow.kbd) ;; gaming-friendly no layer-tap on Space, no home-row mods, arrows on esdf, qwetry layout
 ;; Note: not enabling layer-taps here makes the rest of the file useless.
 (include deflayer/alt_pressed.kbd)  ;; the layer activated when holding the Alt key
