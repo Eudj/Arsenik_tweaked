@@ -87,9 +87,4 @@
   dk5 (macro @1dk @5)
 )
 
-;; Shortcuts
-(defalias
-  kill A-f4
-)
-
 ;; vim: set ft=lisp
