@@ -69,7 +69,7 @@
   icon-match-layer-name yes 
   
   ;; Optionnel : Affiche l'icône de la layer près de ton curseur de souris pendant un instant quand tu changes de layer !
-  tooltip-layer-changes yes 
+  tooltip-layer-changes no 
   tooltip-duration 800
 )
 
