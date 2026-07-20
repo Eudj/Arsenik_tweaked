@@ -64,7 +64,7 @@
   process-unmapped-keys yes
   windows-altgr cancel-lctl-press
 
-  tray-icon "keyboard.ico" 
+  tray-icon "./base.png" 
   ;; Permet à Kanata de chercher automatiquement une icône qui porte le même nom que ta layer
   icon-match-layer-name yes 
   

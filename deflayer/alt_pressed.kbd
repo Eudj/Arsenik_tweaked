@@ -3,7 +3,7 @@
 ;; be used as a combo layer for other keys, like the alt-gr key in this configuration.
 ;; You can customize it as you wish, but it is recommended to keep it as-is for better compatibility
 
-(deflayer alt-pressed
+(deflayer alt-pressed 
   _    _    _    _    _    _    _    _    _    _    _
   @kill    _    _    _    _         _    _    _    _    _
   _    _    _    _    _         _    _    _    _    _
